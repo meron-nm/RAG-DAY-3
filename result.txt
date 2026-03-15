@@ -1,0 +1,332 @@
+main.py"
+
+Loading PDF...
+
+Loaded 7 pages
+
+Splitting document...
+
+Created 16 chunks
+
+Loading embedding model...
+
+
+Creating vector database...
+
+Vector DB Ready
+
+Connecting to Groq LLM...
+
+LLM Ready
+
+RAG Assistant Ready
+Type 'exit' to stop
+
+Ask: python -u "c:\Users\hp\Documents\YEAR 3 SEMESTER II\RAG WORKSHOP\DAY3\main.py"
+
+Retrieved Context
+
+Chunk 1:
+Target  Audience
+●  Information  System  /  Computer  Science  students  ●  Software  engineering  trainees  ●  Backend  /  full-stack  developers  ●  AI  beginners  with  Python  knowledge
+Prereq
+------
+Chunk 2:
+Technology  Stack
+●  Programming  Language:  Python  ●  LLM  Framework:  LangChain  or  LlamaIndex  ●  Vector  Database:  FAISS  or  Chroma  ●  Model  Provider:  OpenAI  or  Hugging  Face  ●  Backen
+------
+Chunk 3:
+DAY  1:  LLM  Fundamentals  &  RAG  Introduction
+Topics  Covered
+●  Introduction  to  Artificial  Intelligence  ●  Overview  of  Large  Language  Models  (LLMs)  ●  How  chatbots  work  ●  Limitat  
+------
+
+AI Answer:
+
+I could not find it in the document.
+
+==============================
+
+Ask: python -u "c:\Users\hp\Documents\YEAR 3 SEMESTER II\RAG WORKSHOP\DAY3\main.py"
+
+Retrieved Context
+
+Chunk 1:
+Target  Audience
+●  Information  System  /  Computer  Science  students  ●  Software  engineering  trainees  ●  Backend  /  full-stack  developers  ●  AI  beginners  with  Python  knowledge
+Prereq
+------
+Chunk 2:
+Technology  Stack
+●  Programming  Language:  Python  ●  LLM  Framework:  LangChain  or  LlamaIndex  ●  Vector  Database:  FAISS  or  Chroma  ●  Model  Provider:  OpenAI  or  Hugging  Face  ●  Backen
+------
+Chunk 3:
+DAY  1:  LLM  Fundamentals  &  RAG  Introduction
+Topics  Covered
+●  Introduction  to  Artificial  Intelligence  ●  Overview  of  Large  Language  Models  (LLMs)  ●  How  chatbots  work  ●  Limitat  
+------
+
+AI Answer:
+
+I could not find it in the document.
+
+==============================
+
+Ask: python -u "c:\Users\hp\Documents\YEAR 3 SEMESTER II\RAG WORKSHOP\DAY3\main.py"
+
+Retrieved Context
+
+Chunk 1:
+Target  Audience
+●  Information  System  /  Computer  Science  students  ●  Software  engineering  trainees  ●  Backend  /  full-stack  developers  ●  AI  beginners  with  Python  knowledge
+Prereq
+------
+Chunk 2:
+Technology  Stack
+●  Programming  Language:  Python  ●  LLM  Framework:  LangChain  or  LlamaIndex  ●  Vector  Database:  FAISS  or  Chroma  ●  Model  Provider:  OpenAI  or  Hugging  Face  ●  Backen
+------
+Chunk 3:
+DAY  1:  LLM  Fundamentals  &  RAG  Introduction
+Topics  Covered
+●  Introduction  to  Artificial  Intelligence  ●  Overview  of  Large  Language  Models  (LLMs)  ●  How  chatbots  work  ●  Limitat  
+------
+
+AI Answer:
+
+I could not find it in the document.
+
+==============================
+
+Ask: hello 
+
+Retrieved Context
+
+Chunk 1:
+DAY  1:  LLM  Fundamentals  &  RAG  Introduction
+Topics  Covered
+●  Introduction  to  Artificial  Intelligence  ●  Overview  of  Large  Language  Models  (LLMs)  ●  How  chatbots  work  ●  Limitat  
+------
+Chunk 2:
+DAY  6:  Final  Project,  Demo  &  Evaluation
+Topics  Covered
+●  Final  project  implementation  ●  Debugging  and  optimization  ●  System  explanation  and  architecture  review
+Practical  Act
+------
+Chunk 3:
+DAY  5:  Backend  API  &  Chat  Interface
+Topics  Covered
+●  Turning  RAG  into  a  backend  service  ●  Introduction  to  FastAPI  ●  API  request/response  flow  ●  Chat-based  user  interfaces
+------
+
+AI Answer:
+
+I could not find it in the document.
+
+==============================
+
+Ask: cna you tell me what rag is 
+
+Retrieved Context
+
+Chunk 1:
+Each  student  or  team  must  build  one  RAG-based  assistant ,  such  as:
+●  University  Notes  Assistant  ●  Policy  Document  Assistant  ●  Course  FAQ  Assistant  ●  Organization  Knowledge  B
+------
+Chunk 2:
+●  Chunk  size  and  overlap  ●  Metadata  usage  ●  Building  the  first  RAG  pipeline  ●  Context  injection  into  LLM  prompts  
+Practical  Activities
+●  Load  PDF  documents  ●  Chunk  and  em
+------
+Chunk 3:
+DAY  1:  LLM  Fundamentals  &  RAG  Introduction
+Topics  Covered
+●  Introduction  to  Artificial  Intelligence  ●  Overview  of  Large  Language  Models  (LLMs)  ●  How  chatbots  work  ●  Limitat  
+------
+
+AI Answer:
+
+Retrieval-Augmented Generation (RAG) is mentioned in the context as an architecture, and it is described as consisting of two components: Retriever + Generator.
+
+==============================
+
+Ask: thank you so much
+
+Retrieved Context
+
+Chunk 1:
+DAY  6:  Final  Project,  Demo  &  Evaluation
+Topics  Covered
+●  Final  project  implementation  ●  Debugging  and  optimization  ●  System  explanation  and  architecture  review
+Practical  Act
+------
+Chunk 2:
+DAY  5:  Backend  API  &  Chat  Interface
+Topics  Covered
+●  Turning  RAG  into  a  backend  service  ●  Introduction  to  FastAPI  ●  API  request/response  flow  ●  Chat-based  user  interfaces
+------
+Chunk 3:
+Technology  Stack
+●  Programming  Language:  Python  ●  LLM  Framework:  LangChain  or  LlamaIndex  ●  Vector  Database:  FAISS  or  Chroma  ●  Model  Provider:  OpenAI  or  Hugging  Face  ●  Backen
+------
+
+AI Answer:
+
+You're welcome.
+
+==============================
+
+Ask: i like you answer 
+
+Retrieved Context
+
+Chunk 1:
+COURSE  CURRICULUM
+Retrieval-Augmented  Generation  (RAG)  Based  AI
+Assistant
+
+Course  Overview
+This  course  provides  students  with  a  comprehensive  introduction  to  Retrieval-Augmented
+------
+Chunk 2:
+ASSISTANTS
+
+DAY  4:  Improving  RAG  Quality  &  Reliability
+Topics  Covered
+●  RAG-specific  prompt  engineering  ●  Structuring  context  effectively  ●  Reducing  hallucinations  ●  Adding  so
+------
+Chunk 3:
+DAY  5:  Backend  API  &  Chat  Interface
+Topics  Covered
+●  Turning  RAG  into  a  backend  service  ●  Introduction  to  FastAPI  ●  API  request/response  flow  ●  Chat-based  user  interfaces
+------
+
+AI Answer:
+
+I could not find it in the document.
+
+==============================
+
+Ask: can you tell me what we are going to learn on day 4
+
+Retrieved Context
+
+Chunk 1:
+ASSISTANTS
+
+DAY  4:  Improving  RAG  Quality  &  Reliability
+Topics  Covered
+●  RAG-specific  prompt  engineering  ●  Structuring  context  effectively  ●  Reducing  hallucinations  ●  Adding  so
+------
+Chunk 2:
+DAY  6:  Final  Project,  Demo  &  Evaluation
+Topics  Covered
+●  Final  project  implementation  ●  Debugging  and  optimization  ●  System  explanation  and  architecture  review
+Practical  Act
+------
+Chunk 3:
+DAY  5:  Backend  API  &  Chat  Interface
+Topics  Covered
+●  Turning  RAG  into  a  backend  service  ●  Introduction  to  FastAPI  ●  API  request/response  flow  ●  Chat-based  user  interfaces
+------
+
+AI Answer:
+
+On DAY 4, the topics covered are:
+
+● RAG-specific prompt engineering
+● Structuring context effectively
+● Reducing hallucinations
+● Adding source citations
+● Testing answer reliability
+
+==============================
+
+Ask: how about on day 6 and 7
+
+Retrieved Context
+
+Chunk 1:
+DAY  6:  Final  Project,  Demo  &  Evaluation
+Topics  Covered
+●  Final  project  implementation  ●  Debugging  and  optimization  ●  System  explanation  and  architecture  review
+Practical  Act
+------
+Chunk 2:
+DAY  5:  Backend  API  &  Chat  Interface
+Topics  Covered
+●  Turning  RAG  into  a  backend  service  ●  Introduction  to  FastAPI  ●  API  request/response  flow  ●  Chat-based  user  interfaces
+------
+Chunk 3:
+Course  Duration  &  Structure
+●  Total  Duration:  2  Weeks  ●  Class  Frequency:  3  Days  per  Week  ●  Total  Sessions:  6  ●  Session  Length:  3–4  Hours  ●  Delivery  Mode:  In-person  ●  Tea
+------
+
+AI Answer:
+
+I could not find it in the document.
+
+==============================
+
+Ask: what are we going to learn on day 6?
+
+Retrieved Context
+
+Chunk 1:
+DAY  6:  Final  Project,  Demo  &  Evaluation
+Topics  Covered
+●  Final  project  implementation  ●  Debugging  and  optimization  ●  System  explanation  and  architecture  review
+Practical  Act
+------
+Chunk 2:
+DAY  5:  Backend  API  &  Chat  Interface
+Topics  Covered
+●  Turning  RAG  into  a  backend  service  ●  Introduction  to  FastAPI  ●  API  request/response  flow  ●  Chat-based  user  interfaces
+------
+Chunk 3:
+ASSISTANTS
+
+DAY  4:  Improving  RAG  Quality  &  Reliability
+Topics  Covered
+●  RAG-specific  prompt  engineering  ●  Structuring  context  effectively  ●  Reducing  hallucinations  ●  Adding  so
+------
+
+AI Answer:
+
+On DAY 6: Final Project, Demo & Evaluation, the topics covered are:
+
+● Final project implementation
+● Debugging and optimization
+● System explanation and architecture review.
+
+==============================
+
+Ask: thank you so much. i appreciate you answers
+
+Retrieved Context
+
+Chunk 1:
+Technology  Stack
+●  Programming  Language:  Python  ●  LLM  Framework:  LangChain  or  LlamaIndex  ●  Vector  Database:  FAISS  or  Chroma  ●  Model  Provider:  OpenAI  or  Hugging  Face  ●  Backen
+------
+Chunk 2:
+ASSISTANTS
+
+DAY  4:  Improving  RAG  Quality  &  Reliability
+Topics  Covered
+●  RAG-specific  prompt  engineering  ●  Structuring  context  effectively  ●  Reducing  hallucinations  ●  Adding  so
+------
+Chunk 3:
+Practical  Activities
+●  Prompt  engineering  experiments  ●  Comparing  answers  with  and  without  retrieval  ●  Visualizing  RAG  workflow
+Learning  Outcomes
+Students  can:
+●  Explain  wha
+------
+
+AI Answer:
+
+You're welcome.
+
+==============================
+
+Ask:
